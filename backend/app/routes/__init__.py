@@ -1,0 +1,1 @@
+# FinPilot AI Routes Namespace
